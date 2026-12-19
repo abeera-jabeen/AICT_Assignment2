@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Tools</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">My Learning Space</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarMenu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="tools.html">Tools</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+
+        <h1 class="text-center mb-4">JavaScript Mini Tools</h1>
+        <p class="text-center mb-5">Explore these simple interactive tools.</p>
+
+        <!-- Task 1: Counter -->
+        <section class="card p-4 mb-4">
+            <h2>1. Counter</h2>
+            <h3 id="count" class="text-center my-3">0</h3>
+
+            <div class="text-center">
+                <button class="btn btn-success" onclick="increase()">Increase</button>
+                <button class="btn btn-danger" onclick="decrease()">Decrease</button>
+                <button class="btn btn-secondary" onclick="resetCounter()">Reset</button>
+            </div>
+        </section>
+
+        <!-- Task 2: Unit Converter -->
+        <section class="card p-4 mb-4">
+            <h2>2. Unit Converter</h2>
+
+            <input type="number" id="convertValue" class="form-control my-3" placeholder="Enter a value">
+
+            <select id="conversionType" class="form-select mb-3">
+                <option value="km">Kilometers to Miles</option>
+                <option value="celsius">Celsius to Fahrenheit</option>
+                <option value="kg">Kilograms to Pounds</option>
+            </select>
+
+            <button class="btn btn-primary" onclick="convertUnit()">Convert</button>
+
+            <p id="convertResult" class="mt-3"></p>
+        </section>
+
+        <!-- Task 3: Calculator -->
+        <section class="card p-4 mb-4">
+            <h2>3. Calculator</h2>
+
+            <input type="number" id="num1" class="form-control my-2" placeholder="Enter first number">
+            <input type="number" id="num2" class="form-control my-2" placeholder="Enter second number">
+
+            <div class="d-flex flex-wrap gap-2 my-3">
+                <button class="btn btn-primary" onclick="calculate('add')">Add</button>
+                <button class="btn btn-primary" onclick="calculate('subtract')">Subtract</button>
+                <button class="btn btn-primary" onclick="calculate('multiply')">Multiply</button>
+                <button class="btn btn-primary" onclick="calculate('divide')">Divide</button>
+            </div>
+
+            <p id="calcResult"></p>
+        </section>
+
+        <!-- Task 4: Digital Clock -->
+        <section class="card p-4 mb-4 text-center">
+            <h2>4. Digital Clock</h2>
+            <h3 id="clock" class="my-3">00:00:00</h3>
+        </section>
+
+        <!-- Task 5: Registration Form -->
+        <section class="card p-4 mb-4">
+            <h2>5. Registration Form</h2>
+
+            <form id="registrationForm" novalidate>
+
+                <label class="form-label mt-2">Full Name</label>
+                <input type="text" id="fullName" class="form-control">
+                <div class="invalid-feedback">Enter a name with at least 3 letters.</div>
+
+                <label class="form-label mt-2">Email</label>
+                <input type="text" id="email" class="form-control">
+                <div class="invalid-feedback">Enter a valid email.</div>
+
+                <label class="form-label mt-2">Phone Number</label>
+                <input type="text" id="phone" class="form-control">
+                <div class="invalid-feedback">Enter exactly 11 digits.</div>
+
+                <label class="form-label mt-2">Age</label>
+                <input type="number" id="age" class="form-control">
+                <div class="invalid-feedback">Age must be between 16 and 60.</div>
+
+                <label class="form-label mt-2">Password</label>
+                <input type="password" id="password" class="form-control">
+                <div class="invalid-feedback">Use 8 characters with uppercase, lowercase and a number.</div>
+
+                <label class="form-label mt-2">Confirm Password</label>
+                <input type="password" id="confirmPassword" class="form-control">
+                <div class="invalid-feedback">Passwords do not match.</div>
+
+                <label class="form-label mt-2">Gender</label>
+                <select id="gender" class="form-select">
+                    <option value="">Select Gender</option>
+                    <option value="Female">Female</option>
+                    <option value="Male">Male</option>
+                    <option value="Other">Other</option>
+                </select>
+                <div class="invalid-feedback">Please select an option.</div>
+
+                <div class="form-check mt-3">
+                    <input type="checkbox" id="terms" class="form-check-input">
+                    <label class="form-check-label" for="terms">I agree to the terms and conditions.</label>
+                    <div class="invalid-feedback">You must accept the terms.</div>
+                </div>
+
+                <button type="submit" class="btn btn-success mt-3">Submit</button>
+                <button type="reset" class="btn btn-secondary mt-3">Reset</button>
+
+            </form>
+
+            <div id="formMessage" class="mt-3"></div>
+        </section>
+
+    </main>
+
+    <footer class="bg-dark text-white text-center p-3">
+        My Learning Space | 2026
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>
